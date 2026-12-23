@@ -1,0 +1,24 @@
+[2026-12-24 01:50:05] [INFO ] ===== Health check started (module=all) =====
+[2026-12-24 01:50:07] [INFO ] CPU usage: 38.0% (warn=75%, crit=90%)
+[2026-12-24 01:50:07] [INFO ] Load average (1m): 2.28 (warn=4.00, crit=6.00)
+[2026-12-24 01:50:13] [INFO ] ===== Health check started (module=all) =====
+[2026-12-24 01:50:14] [INFO ] CPU usage: 40.0% (warn=75%, crit=90%)
+[2026-12-24 01:50:14] [INFO ] Load average (1m): 2.10 (warn=4.00, crit=6.00)
+[2026-12-24 01:50:17] [INFO ] ===== Health check started (module=all) =====
+[2026-12-24 01:50:18] [INFO ] CPU usage: 41.7% (warn=75%, crit=90%)
+[2026-12-24 01:50:18] [INFO ] Load average (1m): 1.93 (warn=4.00, crit=6.00)
+[2026-12-24 01:50:23] [INFO ] ===== Health check started (module=all) =====
+[2026-12-24 01:50:24] [INFO ] CPU usage: 7.6% (warn=75%, crit=90%)
+[2026-12-24 01:50:24] [INFO ] Load average (1m): 1.77 (warn=4.00, crit=6.00)
+[2026-12-24 01:50:25] [INFO ] Memory usage: 31.6% (4850Mi / 15371Mi)
+[2026-12-24 01:50:25] [INFO ] Swap usage: 23.1% (944Mi / 4095Mi)
+[2026-12-24 01:50:25] [INFO ] Disk /: 54% used (119G/233G)
+[2026-12-24 01:50:25] [INFO ] Disk /boot/efi: 1% used (6.4M/1.1G)
+[2026-12-24 01:50:25] [INFO ] Highest inode usage (/): 9%
+[2026-12-24 01:50:25] [INFO ] Network connectivity to 1.1.1.1: reachable
+[2026-12-24 01:50:25] [INFO ] Zombie processes: 0
+[2026-12-24 01:50:25] [INFO ] Service cron: active
+[2026-12-24 01:50:25] [INFO ] Service systemd-journald: active
+[2026-12-24 01:50:25] [INFO ] Service NetworkManager: active
+[2026-12-24 01:50:25] [INFO ] ===== Health check completed (warnings=0, critical=0) =====
+[2026-12-24 01:50:25] [INFO ] Saved health report to /home/pritom-dey/linux-system-health-monitor/reports/health_report_20261224_015023.txt

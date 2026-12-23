@@ -1,0 +1,78 @@
+==============================================================================
+                    LINUX SYSTEM HEALTH MONITOR  v1.0.0
+                    Generated: 2026-12-24 01:50:23 +06
+==============================================================================
+
+▸ SYSTEM INFORMATION
+------------------------------------------------------------------------------
+  Hostname               : Iphone17pro
+  Operating System       : Ubuntu 26.04 LTS
+  Kernel Version         : 7.0.0-48-generic
+  Architecture           : x86_64
+  System Uptime          : 5 hours, 3 minutes
+  Last Boot Time         : 2026-12-23 20:47:11
+  IP Address(es)         : 192.168.0.104
+  Logged-in Users        : 2
+  Timezone               : +06 (UTC+06:00)
+
+▸ CPU & LOAD AVERAGE
+------------------------------------------------------------------------------
+  CPU Model              : Intel(R) Core(TM) i5-6300U CPU @ 2.40GHz
+  CPU Cores              : 4
+  CPU Usage              : 7.6%  [██░░░░░░░░░░░░░░░░░░░░░░] [OK]
+  Load Avg (1/5/15m)     : 1.77 / 2.99 / 4.18  [OK]
+
+▸ MEMORY & SWAP
+------------------------------------------------------------------------------
+  RAM Usage              : 4850 MiB / 15371 MiB (31.6%)  [████████░░░░░░░░░░░░░░░░] [OK]
+  RAM Available          : 10520 MiB
+  Swap Usage             : 944 MiB / 4095 MiB (23.1%)  [██████░░░░░░░░░░░░░░░░░░] [OK]
+
+▸ DISK & STORAGE
+------------------------------------------------------------------------------
+  Mount                Size       Used       Avail      Use%   Usage                      Status
+  /                    233G       119G       103G       54%    [█████████████░░░░░░░░░░░] [OK]
+  /boot/efi            1.1G       6.4M       1.1G       1%     [░░░░░░░░░░░░░░░░░░░░░░░░] [OK]
+
+  Peak Inode Usage       : 9% on /  [OK]
+
+▸ NETWORK
+------------------------------------------------------------------------------
+  Default Gateway        : 192.168.0.1 (wlp1s0)
+  DNS Server(s)          : 127.0.0.53
+  Listening Ports        : 27
+  Interface (wlp1s0)     : 192.168.0.104/24
+  Internet (1.1.1.1)     : Reachable  [OK]
+
+▸ PROCESSES
+------------------------------------------------------------------------------
+  Total Processes        : 298
+  Zombie Processes       : 0  [OK]
+
+  Top 5 Processes by CPU:
+  PID      USER       %CPU    %MEM    COMMAND
+  40956    pritom-+   100     0.0     ps
+  40139    pritom-+   28.1    1.6     antigravity-ide
+  39776    pritom-+   12.6    3.0     brave
+  3320     pritom-+   10.1    1.5     gnome-shell
+  6928     pritom-+   9.4     0.9     brave
+
+  Top 5 Processes by Memory:
+  PID      USER       %MEM    %CPU    COMMAND
+  39776    pritom-+   3.0     12.6    brave
+  31453    pritom-+   2.5     4.4     brave
+  18665    pritom-+   2.4     5.5     antigravity-ide
+  7785     pritom-+   2.4     0.7     brave
+  7349     pritom-+   2.3     6.1     brave
+
+▸ CRITICAL SERVICES
+------------------------------------------------------------------------------
+  ssh                    : Not installed  [SKIP]
+  sshd                   : Not installed  [SKIP]
+  cron                   : active  [OK]
+  systemd-journald       : active  [OK]
+  NetworkManager         : active  [OK]
+
+==============================================================================
+  OVERALL HEALTH STATUS :  HEALTHY    (Warnings: 0 | Critical: 0)
+==============================================================================

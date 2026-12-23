@@ -13,7 +13,7 @@ run_memory() {
         free -m | awk 'NR==2 {
             total=$2; used=$3; avail=$7;
             pct = (total > 0) ? (used / total) * 100 : 0;
-            printf "%d %d %d %.1f", total, used, avail, pct;
+            printf "%d %d %d %.1f\n", total, used, avail, pct;
         }'
     )
 
@@ -28,7 +28,7 @@ run_memory() {
         free -m | awk 'NR==3 {
             total=$2; used=$3;
             pct = (total > 0) ? (used / total) * 100 : 0;
-            printf "%d %d %.1f", total, used, pct;
+            printf "%d %d %.1f\n", total, used, pct;
         }'
     )
 
